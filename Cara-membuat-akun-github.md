@@ -21,9 +21,11 @@ Cara membuat akun github:
 
 6.setelah itu kita bisa membuat sebuah repository,didalamnya berupa dokumen jadi kita bisa membuat judul dan apakah ingon dipublic apa di privat
 
-https://github.com/daffaraifanza/Prakerin/blob/main/6.png
+![](https://github.com/daffaraifanza/Prakerin/blob/main/6.png)
 
-7
+7.lalu kalian pilih create repository
+
+
 
 
 
