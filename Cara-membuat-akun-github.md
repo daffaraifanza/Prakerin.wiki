@@ -5,9 +5,12 @@ Cara membuat akun github:
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/2.png)
 3.setelah itu kalian di tes apakah kalian robot atau manusia
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/3.png)
-4.
+4.setelah itu email kalian akan diverivikasi
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/4.png)
-5.
+5.setelah itu kalian bisa memencet create repository
+![](https://github.com/daffaraifanza/Prakerin/blob/main/5.png)
+6.setelah itu kita bisa membuat sebuah repository,didalamnya berupa dokumen jadi kita bisa membuat judul dan apakah ingon dipublic apa di privat
+
 
 
 
