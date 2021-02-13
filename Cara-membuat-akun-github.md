@@ -29,6 +29,12 @@ Cara membuat akun github:
 
 8.jika berhasil maka tampilanya akan seperti ini
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/8.png)
+
+9.selanjutnya kalian bisa mengklik tulisan add file
+
+
+
 
 
 
