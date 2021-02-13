@@ -5,6 +5,9 @@ Cara membuat akun github:
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/2.png)
 3.setelah itu kalian di tes apakah kalian robot atau manusia
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/3.png)
+4.
+![](https://github.com/daffaraifanza/Prakerin/blob/main/4.png)
+5.
 
 
 
