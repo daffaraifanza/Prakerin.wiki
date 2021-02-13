@@ -39,9 +39,39 @@ Cara membuat akun github:
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
 
-11.
+11.setelah itu kalian bisa mengklik yang bertuliskan chosse your files
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/11.png)
 
+12.setelah kalian pilih file nya automatis akan tertampilkan disini
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/12.png)
+
+13.setelah sudah kalian scrool hingga kebawah sampai menenmukan tulisan commit changes
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/13.png)
+
+14.setelah itu kalian bisa pergi ke wiki untuk menaruh dokumenya disitu
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/14.png)
+
+15.setelah itu kalian bisa membuat create first page
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/15.png)
+
+16.jika sudah bisa kalian ketik terlebih dahulu apapun itu,jika sudah kalian bisa menemukan logo gambar dibawah tersebut
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/16.png)
+
+17.setelah itu kalian bisa menaruh hasil salinan link kalian di logo gambar tersebut
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/17.png)
+
+18.jika sudah selamat gambar kalian akan terpampang di halaman wiki tersebut
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/18.png)
+
+sekian dari saya mohon maaf jika ada kekurangan,terima kasih
 
 
 
