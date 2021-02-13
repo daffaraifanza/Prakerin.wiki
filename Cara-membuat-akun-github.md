@@ -33,6 +33,14 @@ Cara membuat akun github:
 
 9.selanjutnya kalian bisa mengklik tulisan add file
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
+
+10.setelah itu kalian bisa memilih yang bertuliskan upload files
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
+
+11.
+
 
 
 
