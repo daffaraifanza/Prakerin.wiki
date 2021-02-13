@@ -25,6 +25,10 @@ Cara membuat akun github:
 
 7.lalu kalian pilih create repository
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/7.png)
+
+8.jika berhasil maka tampilanya akan seperti ini
+
 
 
 
