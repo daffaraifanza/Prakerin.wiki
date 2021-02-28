@@ -36,6 +36,25 @@ contoh menggunakan Chmod dan juga Chown serta
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2011.png)
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2012.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2013.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2014.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2015.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2016.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2017.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2018.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2019.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2020.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2021.png)
 
 
 4.Jika sudah maka kalian bisa memasukkan perintah seperti ini
