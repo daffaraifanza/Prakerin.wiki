@@ -32,6 +32,10 @@ contoh menggunakan Chmod dan juga Chown serta
 
 3.Setelah sudah maka kita bisa menyaring user ke grup sesuai keinginan kita
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2010.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2011.png)
+
 
 
 4.Jika sudah maka kalian bisa memasukkan perintah seperti ini
