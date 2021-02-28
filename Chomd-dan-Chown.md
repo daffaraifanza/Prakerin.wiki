@@ -56,13 +56,17 @@ contoh menggunakan Chmod dan juga Chown serta
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2021.png)
 
+4.Jika sudah maka kalian bisa memasukkan perintah seperti ini dengan perintah cd/etc/group
 
-4.Jika sudah maka kalian bisa memasukkan perintah seperti ini
-
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2023%20bener.png)
 
 5.Jika sudah kita bisa memasukkan ke dalam salah satu folder dengan perintah cd dan buatlah file ke dalam folder tersebut
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2023%2024.png)
+
 6.Kemudian kita akan mencoba menggunakan perintah chmod pada laporan fauzan.txt
+
+
 
 
 
