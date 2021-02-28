@@ -62,9 +62,16 @@ contoh menggunakan Chmod dan juga Chown serta
 
 5.Jika sudah kita bisa memasukkan ke dalam salah satu folder dengan perintah cd dan buatlah file ke dalam folder tersebut
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2024.png)
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2025.png)
 
-6.Kemudian kita akan mencoba menggunakan perintah chmod pada laporan fauzan.txt
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2026.png)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2027.png)
+
+6.Kemudian kita mencoba perintah chmod pada laporan fauzan.txt
+
 
 
 
