@@ -32,6 +32,8 @@ contoh menggunakan Chmod dan juga Chown serta
 
 3.Setelah sudah maka kita bisa menyaring user ke grup sesuai keinginan kita
 
+
+
 4.Jika sudah maka kalian bisa memasukkan perintah seperti ini
 
 
@@ -39,5 +41,5 @@ contoh menggunakan Chmod dan juga Chown serta
 
 6.Kemudian kita akan mencoba menggunakan perintah chmod pada laporan fauzan.txt
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%229.png)
+
 
