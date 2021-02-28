@@ -10,3 +10,4 @@ contoh menggunakan Chmod dan juga Chown serta
 -Chmod g+w filename
 1.pertama kita buat terlebih dahulu folder baru dan juga group baru dengan perintah mkdir dan groupadd
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%201.png)
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%202.png)
