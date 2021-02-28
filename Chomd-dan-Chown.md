@@ -8,4 +8,5 @@ Chmod digunakan untuk mengubah modeatau fitur pada file atau folder ada pula 3 h
 Chown digunakan jika mengubah pemilik group pada suatu file atau folder 
 contoh menggunakan Chmod dan juga Chown serta
 -Chmod g+w filename
-1.pertama kita buat terlebih dahulu![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%201.png)
+1.pertama kita buat terlebih dahulu folder baru dan juga group baru dengan perintah mkdir dan groupadd
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%201.png)
