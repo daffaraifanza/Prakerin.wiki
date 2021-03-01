@@ -118,7 +118,9 @@ bisa dilihat bahwa user rizqy tidak dapat menulis karena permissionya yang diber
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2038.png)
 
-dan akan seperti ini hasilnya![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2039.png)
+dan akan seperti ini hasilnya
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2039.png)
 
 -chmod o+w filename
 
