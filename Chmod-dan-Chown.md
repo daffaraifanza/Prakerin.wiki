@@ -110,4 +110,57 @@ contoh menggunakan Chmod dan juga Chown serta
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2036.png)
 
-6.
+bisa dilihat bahwa user rizqy tidak dapat menulis karena permissionya yang diberikan kepada user satu group hanya memiliki akses read
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2037.png)
+
+6.Sedangkan user naufal masih bisa mengakses karena dialah yang membuat file tersebut dan bisa menulis dalam file tesebut
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2038.png)
+
+dan akan seperti ini hasilnya![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2039.png)
+
+-chmod o+w filename
+
+1.Pertama kita masuk terlebih dahulu ke folder file yang ingin kita berikan chmod
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2040.png)
+
+2.Jika sudah masuk kedalam folder tersebut maka langkah yang ke 2 kita akan memeberikan akses chwon terlebih dahulu
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2040.png)
+
+3.Jika sudah maka kita beri perintah chmod o+w yang berarti kita akan beri akses write pada other atau orang lain yang berbeda dalam group dan user yang juga bukan didalam group
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2041.png)
+
+4.setelah itu maka kita coba user dari group yang berbeda untuk mengakses file yang telah kita berikan chmod apakah user tersebut bisa mengakses write
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2042.png)
+
+jika kita mendapatkan tulisan seperti ini maka user tersebut diberikan akses write
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2043.png) 
+
+5.Sekarang jika kita coba apakah user didalam satu group yang sama dapat mengakses juga atau tidak
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2044.png)
+
+jika sudah maka kita lihat bahwa tidak bisa mengakses sama sekali karena kita tidak dapat permission dari user 
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2045.png)
+
+-chmod o-rwx foldername
+
+1.Pertama kita ketik perintah ls-lah untuk melihat isi folder dan kita akan memilih folder dan kita akan memilih TKJ_4 untuk diberikan chmod
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2046.png)
+
+2.Disini kita akan melihat menggunakan chmod o-rwx pada folder TKJ_4 dan kita melihat bahwa bagian other akses read,write dan execute telah terhapus
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2047.png)
+
+kesimpulan:
+-setiap file memiliki akses permissionya masing masing yang dibagi 3 yaitu:user,group,other
+-tanda + itu memilik arti membuat atau menambahkan akses
+-tanda - memiliki arti mengurangi akses
