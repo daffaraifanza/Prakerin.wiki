@@ -72,6 +72,8 @@ contoh menggunakan Chmod dan juga Chown serta
 
 6.Kemudian kita mencoba perintah chmod pada laporan fauzan.txt
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2029.png)
+
 
 
 7.Jika sudah kita akan memberikan akses write pada group yang sama dengan perintah g+w
