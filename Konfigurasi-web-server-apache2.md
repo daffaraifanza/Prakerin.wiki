@@ -31,5 +31,13 @@ Tahap penginstalan:
 
 5.Lalu jika kalian sudah ketik kembali perintah cd /var/www/jika kalian ingin pindah kedalam direktori tersebut maka kalian ketik ls-lah
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/one.png)
+
+6.Kemudian kalian buatlah direktori baru disini saya membuatnya dengan nama mkdir-p download
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
+
+7.
+
 
 
