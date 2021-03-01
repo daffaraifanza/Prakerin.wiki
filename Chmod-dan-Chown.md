@@ -80,7 +80,34 @@ contoh menggunakan Chmod dan juga Chown serta
 
 8.Jika berhasil maka akan terlihat pada gambar dibawah,dimana tertulis r-- menjadi rw- pada bagian tengah
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2030.png)
 
+9.Setelah itu kalian bisa memberi akses kepemilikan terlebih dahulu pada file yang kita berikan chmod tadi dengan perintah chwon
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2031.png)
 
+10.nah jika sudah maka dalam user yang berada didalam group yang sama sudah bisa mengakses write
 
+-chmod g-wx filename
+
+1.Pertama tama kita masuk terlebih dahulu ke folder yang filenya ingin kita berikan permission
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2032.png)
+
+2.Lalu kita berikan terlebih dahulu akses kepemilikan pada file yang ingin kita berikan
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2033.png)
+
+3.Disini kita akan dahlu memberi chmod g+wx yang berarti memberikan akses write dan execute pada group supaya nanti bisa tahu perbedaan antara g+wx dan g-wx
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2034.png)
+
+4.Lalu disini baru kita gunakan perintah chmod g-wx,yang berarti adalah mengurangi hak akses write dan execute dan kita lihat bahwa tulisan wx nya terhapus
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2035.png)
+
+5.Setelah itu kita coba lakukan ujicoba apakah user dalam satu group masih bisa mengakses
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ss%2036.png)
+
+6.
