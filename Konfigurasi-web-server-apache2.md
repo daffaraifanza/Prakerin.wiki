@@ -1,4 +1,3 @@
-
 * Instalasi web server apache 2
 pada kali ini kita akan membahas tengtang instalasi web server apache yang dilakukan di virtualbox,lalu kita akan mempersiapkan bahan yang perlu disiapkan seperti berikut:
 
@@ -37,7 +36,12 @@ Tahap penginstalan:
 
 ![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
 
-7.
+7.Selanjutnya masukin perintah chmod -R 755(nama file kalian)
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
+
+8.kemudian kalian bisa ke direktori yang kita buat tadi dengan perintah cd download dan buat file baru,disini saya akan membuat filenya dengan nama filetest.txt dengan perintah touch filetest.txt
+
 
 
 
