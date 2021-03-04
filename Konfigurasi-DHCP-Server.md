@@ -5,4 +5,6 @@ Dalam sebuah jaingan komputer,terdapat istilah server dan client.DHCP server ada
 mungkin itu saja yang bisa diberikan sedikit ilmu tentang DHCP server
 
 Langkah-Langkah konfigurasi:
-1.
+
+1.Pertama tama persiapkan terlebih dahulu repository kalian dengan mengetik nano /etc/apt/source.list lalu jika suda kalian mengetik ctrl+x lalu kalian pilih y lalu kalian enter untuk menyimpanya
+
