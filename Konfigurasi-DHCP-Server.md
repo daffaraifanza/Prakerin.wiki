@@ -6,5 +6,11 @@ mungkin itu saja yang bisa diberikan sedikit ilmu tentang DHCP server
 
 Langkah-Langkah konfigurasi:
 
-1.Pertama tama persiapkan terlebih dahulu repository kalian dengan mengetik nano /etc/apt/source.list lalu jika suda kalian mengetik ctrl+x lalu kalian pilih y lalu kalian enter untuk menyimpanya
+1.Pertama tama persiapkan terlebih dahulu repository kalian dengan mengetik nano /etc/apt/source.list lalu jika suda kalian mengetik ctrl+x lalu kalian pilih y lalu kalian enter untuk menyimpanya.
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/11.png)
+
+2.Kemudian kalian bisa update repository dengan perintah apt-get update
+
+
 
