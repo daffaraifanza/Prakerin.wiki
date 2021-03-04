@@ -72,5 +72,8 @@ PENGUJIAN
 
 16.untuk pengujian saya menggunakan debian 9.7 dengan tampilan gui.buka komputer client kemudian lihat detail network di setting
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/WhatsApp%20Image%202021-03-04%20at%2008.32.34.jpeg)
+
+17.Bisa kita lihat bahwa client telah mendapatkan ip address dari dhcp server yang telah dibuat
 
 
