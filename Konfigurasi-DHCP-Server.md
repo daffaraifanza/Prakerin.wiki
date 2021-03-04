@@ -72,3 +72,5 @@ PENGUJIAN
 
 16.untuk pengujian saya menggunakan debian 9.7 dengan tampilan gui.buka komputer client kemudian lihat detail network di setting
 
+
+
