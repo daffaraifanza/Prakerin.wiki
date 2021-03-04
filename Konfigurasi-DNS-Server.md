@@ -4,4 +4,8 @@ DNS adalah sistem yang meringkas kegiatan tersebut.DNS akan menerjemahkan domain
 
 Langkah-Lngkah konfigurasi:
 
-1.   
+1.Pertama tama kalian login terlebih dahulu,lalu kalian persiapkan terlebih dahulu repository dan kalian lakukan perintah apt-get update
+
+2.Lalu kalian bisa install paket bind9 dengan perintah apt-get install bind9
+
+ 
