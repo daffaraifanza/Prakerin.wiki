@@ -16,3 +16,11 @@ Langkah-Langkah konfigurasi:
 
 3.install paket untuk DHCP server dengan perintah apt-get install isc-dhcp-server
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/1.png)
+
+4.Selanjutnya jika sudah kalian bisa membuka file dhcpd.conf dengan perintah nano /etc/dhcp/dhcpd.conf
+
+![](https://github.com/daffaraifanza/Prakerin/blob/main/2.png)
+
+5.Lalu kalian edit bagian slighty.Hilangkan bagian tanda # dari subnet hingga tanda } dan edit konfigurasi ip dan domain untuk DHCP server yang sesuai
+
