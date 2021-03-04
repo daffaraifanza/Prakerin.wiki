@@ -76,4 +76,6 @@ PENGUJIAN
 
 17.Bisa kita lihat bahwa client telah mendapatkan ip address dari dhcp server yang telah dibuat
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/14.png)
+
 
