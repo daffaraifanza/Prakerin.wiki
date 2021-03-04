@@ -12,5 +12,7 @@ Langkah-Langkah konfigurasi:
 
 2.Kemudian kalian bisa update repository dengan perintah apt-get update
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/apt-get%20update.png)
 
+3.install paket untuk DHCP server dengan perintah apt-get install isc-dhcp-server
 
