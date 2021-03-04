@@ -24,3 +24,7 @@ Langkah-Langkah konfigurasi:
 
 5.Lalu kalian edit bagian slighty.Hilangkan bagian tanda # dari subnet hingga tanda } dan edit konfigurasi ip dan domain untuk DHCP server yang sesuai
 
+![](https://github.com/daffaraifanza/Prakerin/blob/main/ini%20bener.png)
+
+6.kemudian kalian ketik perintah nano /etc/default/isc-dhcp-server
+
