@@ -38,30 +38,29 @@ Langkah-Lngkah konfigurasi:
 
 ### 9.Kita tuliskan perintah nano db.192 lalu kalian ubah localhost menjadi hostname domain dan angka 50 merupakan oktet terakhir dari ip address DNS saya
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
+![9](https://user-images.githubusercontent.com/78832451/110090812-4afea400-7dca-11eb-8be9-c50cff6246cb.png)
 
 ### 10.lalu kalian ketik nano db.daffa.com kemudian kalian ubah localhostnya juga menjadi nama domain dan ip nya menjadi ip address DNS
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
+![10](https://user-images.githubusercontent.com/78832451/110090818-4cc86780-7dca-11eb-9bc8-d3bbb1ce31d6.png)
 
 ### 11.Kemudian kalian ketikkan  nano /etc/resolv.conf dan ubah nameserver menjadi ip address dan search menjadi domain
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/11.png)
+![11](https://user-images.githubusercontent.com/78832451/110090822-4d60fe00-7dca-11eb-8ec3-f896d4bdaaff.png)
 
 ### 12.Jika sudah kalian bisa restart network dengan  perintah /etc/init.d/networking restart hingga status nya ok
 
 ### 13.Jika sudah kita cek dns nya apakah telah listen dengan perintah netstat -tulpen
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/14.png)
 
 ### 14.lalu kita install paket dnsutils dengan perintah apt-get install dns-utils
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/15.png)
+
 
 ### 15.kemudian kita cek apakah dns sudah berhasil atau belum dengan perintah nslookup(domain name)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/16.png)
+![16](https://user-images.githubusercontent.com/78832451/110090832-4fc35800-7dca-11eb-987a-3107727204ee.png)
 
 ### 16.lalu jika usdah kita juga cek juga nslookup(ip address)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/16.png)
+![16](https://user-images.githubusercontent.com/78832451/110090832-4fc35800-7dca-11eb-987a-3107727204ee.png)
