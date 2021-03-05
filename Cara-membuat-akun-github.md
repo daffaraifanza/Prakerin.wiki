@@ -27,6 +27,21 @@ Cara membuat akun github:
 
 9.Buat repository kalian ingin digunakan untuk public atau private
 
+![f](https://user-images.githubusercontent.com/78832451/110099202-9ff2e800-7dd3-11eb-9dbf-422a96c4a5b3.png)
+
+10.kemudian kalian pilih yang add a readme file 
+
+![f](https://user-images.githubusercontent.com/78832451/110099202-9ff2e800-7dd3-11eb-9dbf-422a96c4a5b3.png)
+
+11.Jika sudah kalian bisa mengklik create a repository
+
+![g](https://user-images.githubusercontent.com/78832451/110099203-a1241500-7dd3-11eb-89ad-b4a9cbc4b695.png)
+
+12.Selamat akun github anda telah selesai
+
+![h](https://user-images.githubusercontent.com/78832451/110099207-a1241500-7dd3-11eb-9228-1d707d8283f3.png)
+
+
 
 
 
