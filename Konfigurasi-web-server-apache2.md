@@ -47,41 +47,43 @@ Tahap penginstalan:
 
 9.Selanjutnya masuk file yang telah dibuat tadi dengan perintah nano filetest.txt
 
-10.Jika kalian sudah masuk kedalam file tersebut misalnya saya menulis index file server daffa,jika sudah kalian bisa menyimpan nya didalam file tersebut
+![five](https://user-images.githubusercontent.com/78832451/110095918-f9f1ae80-7dcf-11eb-9ec5-01e17f55fa25.png)
 
+10.Jika kalian sudah masuk kedalam file tersebut misalnya saya menulis index file server daffa,jika sudah kalian bisa menyimpan nya didalam file tersebut
 
 11.Selanjutnya pindah direktori dengan perintah cd /etc/apache2,kemudian cd sites-available.Jika sudah ketik perintah ls-lah untuk menampilkan file yang terdapat di direktori tersebut
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/six.png)
+![six](https://user-images.githubusercontent.com/78832451/110095935-fd853580-7dcf-11eb-9b20-8d85eb90b8a5.png)
 
 12.Lalu kalian  copy file 000-default.conf dengan nama yang berbeda disini saya memberi namanya dengan nama download.conf ketikkan perintah cp 000-default.conf download.conf untuk meng copynya lalu jika sudah buka file yang telah dicopy dengan perintah nano download.conf
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/seven.png)
+![seven](https://user-images.githubusercontent.com/78832451/110095932-fcec9f00-7dcf-11eb-8bc6-977d75e0d158.png)
 
 13.Selanjutnya pada bagian ini tambahkan nama direktori yang telah kita buat,karena tadi saya membuat dengan nama html,jadi tambahkan saja langsung
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/eight.png)
+![eight](https://user-images.githubusercontent.com/78832451/110095915-f8c08180-7dcf-11eb-8a77-5e78c1c67baf.png)
 
 14.Selanjutnya masukan perintah a2ensite download.conf untuk mengaktifkan vhost yang telah dibuat apache  
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/nine.png) 
+![nine](https://user-images.githubusercontent.com/78832451/110095927-fbbb7200-7dcf-11eb-952f-c63fdb371c7d.png)
 
 15.Ketikkan perintah cd /var/www,selanjutnya jika kalian sudah masuk kedalamfile tersebut kalian bida mengetik ls-lah
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/one.png)
+![one](https://user-images.githubusercontent.com/78832451/110095929-fcec9f00-7dcf-11eb-94ee-942168fc783f.png)
 
 16.Lalu kalian bisa masuk ke direktori html dengan perintah cd htmldan ketikkan perintah ls-lahuntuk melihat direktori yang sudah kita pindahkan tadi
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/twelfe.png)
+![twelve](https://user-images.githubusercontent.com/78832451/110095945-00802600-7dd0-11eb-8d0c-e2afffa78c37.png)
 
 17.Kemudian kita bisa masukkan perintah systemctl restart apache2 untuk merestart apachenya
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/ten.png)
+![ten](https://user-images.githubusercontent.com/78832451/110095940-feb66280-7dcf-11eb-9fae-cd7584685b98.png)
 
 18.Selanjutnya kalian bisa mengakses webserver apache2 pada browser dengan menuliskan ip address,misalnya untuk mengaksesnya kalian ketik 192.168.43.50 lalu kalian bisa mengetik file.txt
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/fivetheen.png)
+![fivetheen](https://user-images.githubusercontent.com/78832451/110095920-fa8a4500-7dcf-11eb-8b0e-e9735ad464d3.png)
 
 19.Selamat webserverapache kalian telah berhasil dibuat
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/sixteen.png)
+![sixteen](https://user-images.githubusercontent.com/78832451/110095937-fe1dcc00-7dcf-11eb-9054-bf3881fa29f2.png)
+
