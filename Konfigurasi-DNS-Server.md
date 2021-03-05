@@ -8,33 +8,33 @@ Langkah-Lngkah konfigurasi:
 
 ### 2.Lalu kalian bisa install paket bind9 dengan perintah apt-get install bind9
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/1.png)
+![1](https://user-images.githubusercontent.com/78832451/110089810-235b0c00-7dc9-11eb-9c70-ad674f065761.png)
 
 ### 3.Kemudian ketikm perintah nano/etc/hostname edit file kalian dengan hostnameyang ingin kalian pakai di DNS lalu kalian save perubahan tersebut
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/2.png)
+![2](https://user-images.githubusercontent.com/78832451/110089813-248c3900-7dc9-11eb-825b-c96d16030f66.png)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/3.png) 
+![3](https://user-images.githubusercontent.com/78832451/110089817-2524cf80-7dc9-11eb-8681-3cbd6684f1e4.png)
 
 ### 4.masuk ke file hosts dengan perintah nano /etc/hosts kemudian edit menjadi ip address dns dan juga hostname dns
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/4.png)
+![4](https://user-images.githubusercontent.com/78832451/110089820-25bd6600-7dc9-11eb-80e3-3ef1dd109722.png)
 
 ### 5.Ketikan perintah nano /etc/network/interfaces kemudian kalian isikan interface enp0s8dengan ip address yang sesuai
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/5.png)
+![5](https://user-images.githubusercontent.com/78832451/110089821-2655fc80-7dc9-11eb-9643-0e32b85a216a.png)
 
 ### 6.Lalu kita pindah ke direktori bind dengan perintah cd/etc/bind kemudian kita ketik ls untuk melihat file yang ada
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/6.png)
+![6](https://user-images.githubusercontent.com/78832451/110089824-26ee9300-7dc9-11eb-9906-96cbfa366a0f.png)
 
 ### 7.Kemudian kalian copy file db.127 db.local tuliskan perintah cp db.127(namafile) dan cp db.local(namafile) kemudian kita bisa melihat hasilnya
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/7.png)
+![7](https://user-images.githubusercontent.com/78832451/110089827-27872980-7dc9-11eb-9920-ef32fbe01164.png)
 
 ### 8.Kalau sudah kita ketikkan nanonamed.conf.default.zones lalu kita ubah 3 oktet ip nya menjadi 3 oktet pertama dari ip dns yang kita tulis dari belakang ke depan serta ubah nama menjadi hostname DNS kita dan ubah file yang telah dicopy
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/8.png)
+![8](https://user-images.githubusercontent.com/78832451/110089830-281fc000-7dc9-11eb-98cf-253c5878bc35.png)
 
 ### 9.Kita tuliskan perintah nano db.192 lalu kalian ubah localhost menjadi hostname domain dan angka 50 merupakan oktet terakhir dari ip address DNS saya
 
