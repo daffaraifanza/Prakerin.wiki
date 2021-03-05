@@ -52,10 +52,11 @@ Langkah-Lngkah konfigurasi:
 
 ### 13.Jika sudah kita cek dns nya apakah telah listen dengan perintah netstat -tulpen
 
+![14](https://user-images.githubusercontent.com/78832451/110090828-4e922b00-7dca-11eb-9ca2-52106c740a35.png)
 
 ### 14.lalu kita install paket dnsutils dengan perintah apt-get install dns-utils
 
-
+![15](https://user-images.githubusercontent.com/78832451/110090830-4f2ac180-7dca-11eb-84ca-08add723c8aa.png)
 
 ### 15.kemudian kita cek apakah dns sudah berhasil atau belum dengan perintah nslookup(domain name)
 
