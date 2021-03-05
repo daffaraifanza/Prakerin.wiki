@@ -1,87 +1,31 @@
 Cara membuat akun github:
 1.pertama tama yang harus kalian lakukan adalah membuka webnya yaitu github.com
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/1.png)
+![a](https://user-images.githubusercontent.com/78832451/110099175-95d0e980-7dd3-11eb-94b8-96ee9e37a6b9.png)
 
-2.setelah itu kalian akan mengisi username,alamat email dan password
+2.Setelah itu kalian akan disuruh untuk mengisi username,email address,password
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/2.png)
+![b](https://user-images.githubusercontent.com/78832451/110099191-9d908e00-7dd3-11eb-9be1-8656ebd45d2c.png)
 
-3.setelah itu kalian di tes apakah kalian robot atau manusia
+3.Lalu setelah itu kalian akan disuruh untuk melakukan verivikasi untuk akun kalian,jika sudah maka bisa klik create account
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/3.png)
+![c](https://user-images.githubusercontent.com/78832451/110099193-9e292480-7dd3-11eb-9bd1-d251a4a71f5f.png)
 
-4.setelah itu email kalian akan diverivikasi
+4.Setelah itu nantinya kalian akan disuruh untuk memverifikasi account kalian
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/4.png)
+5.Jika sudah terverifikasi maka akan muncul notif seperti ini
 
-5.setelah itu kalian bisa memencet create repository
+![d](https://user-images.githubusercontent.com/78832451/110099198-9f5a5180-7dd3-11eb-9cb7-cb687f22a753.png)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/5.png)
+6.Lalu nanti kalian akan disuruh untuk mengenani beberapa pengalaman anda dalam progamming,isi sesuai dengan pengalaman yang anda bisa
 
-6.setelah itu kita bisa membuat sebuah repository,didalamnya berupa dokumen jadi kita bisa membuat judul dan apakah ingon dipublic apa di privat
+7.Lalu setelah itu kalian akan ditanyakan untuk rencana kita untuk memnggunakan github,karena saya seorang pelajar maka saya pilih yang pelajar
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/6.png)
+8.Selanjutnya anda dapat membuat repository baru dengan mengklik createa repository
 
-7.lalu kalian pilih create repository
+![f](https://user-images.githubusercontent.com/78832451/110099202-9ff2e800-7dd3-11eb-9dbf-422a96c4a5b3.png)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/7.png)
-
-8.jika berhasil maka tampilanya akan seperti ini
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/8.png)
-
-9.selanjutnya kalian bisa mengklik tulisan add file
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
-
-10.setelah itu kalian bisa memilih yang bertuliskan upload files
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
-
-11.setelah itu kalian bisa mengklik yang bertuliskan chosse your files
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/11.png)
-
-12.setelah kalian pilih file nya automatis akan tertampilkan disini
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/12.png)
-
-13.setelah sudah kalian scrool hingga kebawah sampai menenmukan tulisan commit changes
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/13.png)
-
-14.setelah itu kalian bisa pergi ke wiki untuk menaruh dokumenya disitu
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/14.png)
-
-15.setelah itu kalian bisa membuat create first page
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/15.png)
-
-16.jika sudah bisa kalian ketik terlebih dahulu apapun itu,jika sudah kalian bisa menemukan logo gambar dibawah tersebut
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/16.png)
-
-17.setelah itu kalian bisa menaruh hasil salinan link kalian di logo gambar tersebut
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/17.png)
-
-18.jika sudah selamat gambar kalian akan terpampang di halaman wiki tersebut
-
-![](https://github.com/daffaraifanza/Prakerin/blob/main/18.png)
-
-sekian dari saya mohon maaf jika ada kekurangan,terima kasih
-
-
-
-
-
-
-
-
-
-
+9.Buat repository kalian ingin digunakan untuk public atau private
 
 
 
