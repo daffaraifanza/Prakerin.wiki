@@ -14,41 +14,41 @@ pada kali ini kita akan membahas tengtang instalasi web server apache yang dilak
 Tahap penginstalan:
 1.buka sistem operasi debian 9.7 kemudian kalian login dengan username dan password kalian dan masuk dengan perintah su kemudian kalian isikan password kalian.
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/1.png)
+![1](https://user-images.githubusercontent.com/78832451/110095881-f100dd00-7dcf-11eb-89e8-0b350d7533ee.png)
 
 2.selanjutnya kalian bisa ketik perintah apt-get install apache2 untuk mengkonfirmasinya kalian ketik y
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/5.png)
+![5](https://user-images.githubusercontent.com/78832451/110095899-f4946400-7dcf-11eb-81e7-43b006da53ec.png)
+
 
 3.kemudian kalian masukkan perintah apt-get install net-tools
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/6.png)
+![6](https://user-images.githubusercontent.com/78832451/110095903-f52cfa80-7dcf-11eb-8e11-30010169e587.png)
 
 4.Lalu kalian ketikkan perintah ifconfig untuk melihat ip address pada debian ini
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/7.png)
+![7](https://user-images.githubusercontent.com/78832451/110095904-f52cfa80-7dcf-11eb-8bec-8cba6b9814d2.png)
 
 5.Lalu jika kalian sudah ketik kembali perintah cd /var/www/jika kalian ingin pindah kedalam direktori tersebut maka kalian ketik ls-lah
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/one.png)
+![8](https://user-images.githubusercontent.com/78832451/110095908-f5c59100-7dcf-11eb-8503-519a4f58449e.png)
 
 6.Kemudian kalian buatlah direktori baru disini saya membuatnya dengan nama mkdir-p download
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/9.png)
+![9](https://user-images.githubusercontent.com/78832451/110095909-f65e2780-7dcf-11eb-818d-a18951562191.png)
 
 7.Selanjutnya masukin perintah chmod -R 755(nama file kalian)
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/10.png)
+![10](https://user-images.githubusercontent.com/78832451/110095910-f6f6be00-7dcf-11eb-8329-f83ae7375b12.png)
 
 8.kemudian kalian bisa ke direktori yang kita buat tadi dengan perintah cd download dan buat file baru,disini saya akan membuat filenya dengan nama filetest.txt dengan perintah touch filetest.txt
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/four.png)
+![four](https://user-images.githubusercontent.com/78832451/110095922-fb22db80-7dcf-11eb-95c7-18eaa5944b8e.png)
 
 9.Selanjutnya masuk file yang telah dibuat tadi dengan perintah nano filetest.txt
 
 10.Jika kalian sudah masuk kedalam file tersebut misalnya saya menulis index file server daffa,jika sudah kalian bisa menyimpan nya didalam file tersebut
 
-![](https://github.com/daffaraifanza/Prakerin/blob/main/five.png)
 
 11.Selanjutnya pindah direktori dengan perintah cd /etc/apache2,kemudian cd sites-available.Jika sudah ketik perintah ls-lah untuk menampilkan file yang terdapat di direktori tersebut
 
