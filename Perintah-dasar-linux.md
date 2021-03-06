@@ -1,40 +1,230 @@
-1.apt-get remove command
+1.apt search command
 
-perintah apt-get remove 
+perintah ini digunakan untuk mencari paket yang cocok dengan apa yang kita inginkan
 
-![apt get remove](https://user-images.githubusercontent.com/78832451/110089532-ceb79100-7dc8-11eb-8ae5-72982169ad56.png)
-![apt search](https://user-images.githubusercontent.com/78832451/110089558-d9722600-7dc8-11eb-9162-3c407f530228.png)
-![apt search2](https://user-images.githubusercontent.com/78832451/110089562-da0abc80-7dc8-11eb-951c-025b618fe11b.png)
-![apt-get install](https://user-images.githubusercontent.com/78832451/110089570-db3be980-7dc8-11eb-9865-6c196806bb03.png)
-![apt-get update](https://user-images.githubusercontent.com/78832451/110089572-dbd48000-7dc8-11eb-8752-966e03d4b8d1.png)
-![awk](https://user-images.githubusercontent.com/78832451/110089573-dc6d1680-7dc8-11eb-9462-9fd596ab0ef3.png)
-![cat](https://user-images.githubusercontent.com/78832451/110089575-dd05ad00-7dc8-11eb-8b47-c5c08b707f44.png)
-![cp](https://user-images.githubusercontent.com/78832451/110089578-dd05ad00-7dc8-11eb-87ab-188578eb7dd4.png)
-![df -h](https://user-images.githubusercontent.com/78832451/110089581-dd9e4380-7dc8-11eb-8993-e798bd97cb23.png)
-![du](https://user-images.githubusercontent.com/78832451/110089585-de36da00-7dc8-11eb-94ec-79040e00c7be.png)
-![find](https://user-images.githubusercontent.com/78832451/110089586-decf7080-7dc8-11eb-9076-750800d65c05.png)
-![groubdel](https://user-images.githubusercontent.com/78832451/110089588-df680700-7dc8-11eb-9110-27606c84bb89.png)
-![groupadd](https://user-images.githubusercontent.com/78832451/110089591-df680700-7dc8-11eb-8153-38e40c7d021a.png)
-![history](https://user-images.githubusercontent.com/78832451/110089592-e0009d80-7dc8-11eb-98f6-15ea3978d261.png)
-![hostname](https://user-images.githubusercontent.com/78832451/110089594-e0993400-7dc8-11eb-8a12-89442dad7cd0.png)
-![ifconfig](https://user-images.githubusercontent.com/78832451/110089598-e131ca80-7dc8-11eb-87e8-deef171e49db.png)
-![less bener](https://user-images.githubusercontent.com/78832451/110089601-e1ca6100-7dc8-11eb-80bb-669d5268feba.png)
-![less](https://user-images.githubusercontent.com/78832451/110089604-e3942480-7dc8-11eb-8e28-54cf2cc9dc83.png)
-![ls](https://user-images.githubusercontent.com/78832451/110089607-e3942480-7dc8-11eb-84e3-0fbbe4e93e05.png)
-![lspci](https://user-images.githubusercontent.com/78832451/110089609-e42cbb00-7dc8-11eb-9311-961eaee60233.png)
-![lsusb](https://user-images.githubusercontent.com/78832451/110089612-e55de800-7dc8-11eb-9ab5-00c5740dddb0.png)
-![mkdir](https://user-images.githubusercontent.com/78832451/110089613-e55de800-7dc8-11eb-8566-44e182e230e7.png)
-![mv](https://user-images.githubusercontent.com/78832451/110089615-e5f67e80-7dc8-11eb-9ef2-0c1e62753ba1.png)
-![ps ax](https://user-images.githubusercontent.com/78832451/110089621-e68f1500-7dc8-11eb-9e93-5f26caec9431.png)
-![ps ax2](https://user-images.githubusercontent.com/78832451/110089624-e727ab80-7dc8-11eb-9edc-75153cc63a64.png)
-![pwd](https://user-images.githubusercontent.com/78832451/110089626-e7c04200-7dc8-11eb-8e14-83e00199ad57.png)
-![sed 2](https://user-images.githubusercontent.com/78832451/110089629-e858d880-7dc8-11eb-8266-ec228d96a45b.png)
-![sed](https://user-images.githubusercontent.com/78832451/110089631-e8f16f00-7dc8-11eb-8dc6-185403dd2658.png)
-![tail](https://user-images.githubusercontent.com/78832451/110089633-e98a0580-7dc8-11eb-97e1-fc7d74f6d7bc.png)
-![tar](https://user-images.githubusercontent.com/78832451/110089636-ea229c00-7dc8-11eb-863e-dd5c9f5614e3.png)
-![useradd](https://user-images.githubusercontent.com/78832451/110089640-ea229c00-7dc8-11eb-9c24-bc92db3f7c5f.png)
-![userdel](https://user-images.githubusercontent.com/78832451/110089644-eabb3280-7dc8-11eb-9284-f88a064e308f.png)
-![vi 2](https://user-images.githubusercontent.com/78832451/110089645-eb53c900-7dc8-11eb-8785-b005c910ee85.png)
-![vi](https://user-images.githubusercontent.com/78832451/110089646-ebec5f80-7dc8-11eb-9068-65c36a7493dc.png)
-![wget](https://user-images.githubusercontent.com/78832451/110089649-ebec5f80-7dc8-11eb-9476-ead06d0d431b.png)
-![who](https://user-images.githubusercontent.com/78832451/110089650-ec84f600-7dc8-11eb-9323-c10582d34726.png)
+![apt search](https://user-images.githubusercontent.com/78832451/110191070-5816a400-7e59-11eb-9b77-cab3ffea1094.png)
+
+2.apt-get install command
+
+perintah ini digunakan untuk menginstall paket
+
+![apt-get isntall](https://user-images.githubusercontent.com/78832451/110191072-59e06780-7e59-11eb-9967-f4a6427d52eb.png)
+
+3.apt-get remove command
+
+perintah ini digunakan untuk menghapus instalasi paket
+
+![apt-get remove](https://user-images.githubusercontent.com/78832451/110191073-5a78fe00-7e59-11eb-9ca6-4d01ebf028cc.png)
+
+4.apt-get update command
+
+perintah ini digunakan untuk mengupdate index suatu paket
+
+![apt-get update](https://user-images.githubusercontent.com/78832451/110191074-5b119480-7e59-11eb-9d9b-e3cc0a315400.png)
+
+5.cat command
+
+perintah ini digunakan untuk menggabungkan file
+
+![cat](https://user-images.githubusercontent.com/78832451/110191081-5c42c180-7e59-11eb-8457-85c47dbf33e0.png)
+
+6.cd command
+
+perintah ini digunakan untuk menjelajahi suatu file dan sebuah direktori linux 
+
+![cd](https://user-images.githubusercontent.com/78832451/110191082-5e0c8500-7e59-11eb-8355-e9e9bf55b98e.png)
+
+7.cp command
+
+perintah ini digunakan untuk meng copy suatu file atau folder
+
+![cp bener](https://user-images.githubusercontent.com/78832451/110191084-5f3db200-7e59-11eb-9446-2dba94816fd3.png)
+
+8.df command 
+
+perintah ini digunakan untuk mendapatkan laporan tentangpenggunaan disk space system
+
+![df -h](https://user-images.githubusercontent.com/78832451/110191085-5f3db200-7e59-11eb-8894-007df2eeb2e7.png)
+
+9.du command 
+
+perintah ini digunakan untuk mememriksa seberapa banyak space yang digunakan oleh file atau folder yang kita buat
+
+![du](https://user-images.githubusercontent.com/78832451/110191087-606edf00-7e59-11eb-9355-268d3de6af94.png)
+
+10.echo command
+
+perintah ini digunakan untuk menambahkan beberapa data ke dalam satu file
+
+![echo](https://user-images.githubusercontent.com/78832451/110191088-61077580-7e59-11eb-8423-54e15c6f011a.png)
+
+11.find command
+
+perintah ini digunakan untuk mencari suatu file atau direktori
+
+![find](https://user-images.githubusercontent.com/78832451/110191089-61a00c00-7e59-11eb-8f8f-ab612e814fd4.png)
+
+12.groupdel command
+
+perintah ini digunakan untuk menghapus group
+
+![groubdel](https://user-images.githubusercontent.com/78832451/110191091-6238a280-7e59-11eb-9a34-a019b6e406f5.png)
+
+13.groupadd command
+
+perintah ini digunakan untuk menambahkan group baru
+
+![groupadd](https://user-images.githubusercontent.com/78832451/110191092-62d13900-7e59-11eb-8749-81bdbf9fcd25.png)
+
+14.gzip command
+
+perintah ini digunakan untuk mengarsip dan mengkompres file apapun ke dalam format .gz
+
+![gzip](https://user-images.githubusercontent.com/78832451/110191095-6369cf80-7e59-11eb-8b27-8657c5efe59a.png)
+
+15.gunzip command
+
+perintah ini digunakan untuk mengesktrak file gzip menjadi file asli
+
+![gunzip](https://user-images.githubusercontent.com/78832451/110191094-6369cf80-7e59-11eb-9ab3-5e9da01e5280.png)
+
+16.history command
+
+perintah ini digunakan untuk melihat riwayat perintah yang sudah pernah digunakan sebelumnya
+
+![history](https://user-images.githubusercontent.com/78832451/110191096-64026600-7e59-11eb-8aec-fc58085a74b6.png)
+
+17.hostname command
+
+perintah ini digunakan untuk mengetahui nama host
+
+![hostname](https://user-images.githubusercontent.com/78832451/110191097-649afc80-7e59-11eb-9c33-bfb3d989264f.png)
+
+18.ifconfig command
+
+perintah ini digunakan untuk menampilkan informasi status jaringan,melihat alamat ip perangkat,menampilkan konfigurasi jaringan
+
+![ifconfig](https://user-images.githubusercontent.com/78832451/110191098-65339300-7e59-11eb-8e29-56a90b9cf6e1.png)
+
+19.less command 
+
+perintah ini digunakan untuk menampilkan konten file atau output dari suatu file dalam satu halaman 
+
+![less](https://user-images.githubusercontent.com/78832451/110191100-65339300-7e59-11eb-85fa-baef6017ec35.png)
+
+20.ls command
+
+perintah ini digunakan untuk menampilkan isi dari direktori yang digunakan saat ini
+
+![ls](https://user-images.githubusercontent.com/78832451/110191101-65cc2980-7e59-11eb-8197-116db905e84d.png)
+
+21.lspci command
+
+perintah ini digunakan untuk meliaat spesfikasi hardware dari perangkat yang sedang digunakan
+
+![lspci](https://user-images.githubusercontent.com/78832451/110191103-6664c000-7e59-11eb-9a45-6fd5fd082166.png)
+
+22.lsusb command
+
+perintah ini digunakan untuk menampilkan list perangkat yang ada di port usb
+
+![lsusb](https://user-images.githubusercontent.com/78832451/110191104-66fd5680-7e59-11eb-8659-bdd95d7e5c09.png)
+
+23.man command
+
+perintah ini digunakan untuk mencari instruksi manual dari perintahyang dicari
+
+![man ls](https://user-images.githubusercontent.com/78832451/110191105-66fd5680-7e59-11eb-96d0-0b58aa9e335a.png)
+
+24.mkdir command
+
+perintah ini diguanakan untuk memebuat folder/direktori baru
+
+![mkdir](https://user-images.githubusercontent.com/78832451/110191106-6795ed00-7e59-11eb-9b1b-f5267d3a8bbf.png)
+
+25.mv command
+
+perintah ini digunakan untuk memindahkan file
+
+![mv](https://user-images.githubusercontent.com/78832451/110191107-682e8380-7e59-11eb-8176-0f4a4e5b80cf.png)
+
+26.nano  command
+
+perintah ini digunakan untuk membuka dan mengedit suatu file
+
+![nano](https://user-images.githubusercontent.com/78832451/110191108-68c71a00-7e59-11eb-81fc-59f8fd7860d0.png)
+
+27.ps ax command
+
+perintah ini digunakan untuk menampilkan informasi proses yang sedang berjalan
+
+![ps ax](https://user-images.githubusercontent.com/78832451/110191110-695fb080-7e59-11eb-9cc8-bf3871d87c4b.png)
+
+28.pwd command
+
+perintah ini digunakan untuk untuk mencari path dari direktori yang sedang kita gunakan
+
+![pwd](https://user-images.githubusercontent.com/78832451/110191111-69f84700-7e59-11eb-974a-24f2954efb37.png)
+
+29.su command
+
+perintah ini digunakan untuk masuk ke super user/root dengan mengisikan password
+
+![su](https://user-images.githubusercontent.com/78832451/110191112-69f84700-7e59-11eb-9742-53ef9ce77844.png)
+
+30.tail command 
+
+perintah ini digunakan untuk menampilkan sepuluh baris terakhir dari suatu file misal tail etc/network/interfaces
+
+![tail](https://user-images.githubusercontent.com/78832451/110191113-6a90dd80-7e59-11eb-8fd8-edb5f7c8b186.png)
+
+31.touch command
+
+perintah ini digunakan untuk membuat file baru 
+
+![touch](https://user-images.githubusercontent.com/78832451/110191115-6bc20a80-7e59-11eb-9933-b7683e133dc9.png)
+
+32.unzip command
+
+perintah ini digunakan untuk mengestrak file zip ke arsip zip
+
+![unzip](https://user-images.githubusercontent.com/78832451/110191117-6bc20a80-7e59-11eb-8bd9-f2f4afef7b60.png)
+
+33.useradd command
+
+perintah ini digunakan untuk menambah user yang sesuai dengan keinginan kita
+
+![useradd](https://user-images.githubusercontent.com/78832451/110191118-6c5aa100-7e59-11eb-8b01-54d27d8ae5c2.png)
+
+34.userdel command
+
+perintah ini digunakan untuk menghapus user yang sesuai keinginan kita
+
+![userdel](https://user-images.githubusercontent.com/78832451/110191119-6cf33780-7e59-11eb-9a38-92475f15170a.png)
+
+35.w command
+
+perintah ini digunakan untuk menampilkan informasi tentang user yang masuk saat ini dan apa yang dilakukannya
+
+![w](https://user-images.githubusercontent.com/78832451/110191120-6cf33780-7e59-11eb-8c35-41019378d908.png)
+
+36.wget command
+
+perintah ini digunakan untuk mengovertasikan tautan dalam file ke file kita
+
+![wget](https://user-images.githubusercontent.com/78832451/110191122-6d8bce00-7e59-11eb-8423-766a8e1964e8.png)
+
+37.who command
+
+perintah ini digunakan untuk menampilkan user pada saat ini yang sedang dipakai
+
+![who](https://user-images.githubusercontent.com/78832451/110191123-6e246480-7e59-11eb-89fe-ab3535596776.png)
+
+38.zip command
+
+perintah ini digunakan untuk meng compress dile ke arsip zip
+
+![zip](https://user-images.githubusercontent.com/78832451/110191124-6ebcfb00-7e59-11eb-9875-2ba8c2610668.png)
+
+
+ 
